@@ -1,4 +1,4 @@
-import ABCJS from "https://cdn.jsdelivr.net/npm/abcjs@6.7.2/+esm";
+import ABCJS from "https://cdn.jsdelivr.net/npm/abcjs@6.7.3/+esm";
 import { Modal } from "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/+esm";
 import { MidiLibrary } from "https://marmooo.github.io/free-midi/midi-library.js";
 import notesToAbc from "./midi2abc.js";
